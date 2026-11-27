@@ -1,0 +1,18 @@
+# Node
+node_modules/
+coverage/
+.nyc_output/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+token*.txt
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
